@@ -1,0 +1,58 @@
+[versions]
+# Core AndroidX and Testing versions
+agp = "8.11.2"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+activity = "1.11.0"
+constraintlayout = "2.2.1"
+
+# Location/Room/Lifecycle/Worker Versions
+playServicesMaps = "18.2.0"
+playServicesLocation = "21.0.1"
+room = "2.6.1"
+lifecycle = "2.8.1"
+legacySupport = "1.0.0"
+kotlin = "1.9.0" # Required for the kotlin-kapt plugin
+workManager = "2.9.0"
+
+# === NEW VERSIONS FOR AUTHENTICATION ===
+firebaseBom = "33.1.1"
+googleGmsServices = "4.4.2" # Google Services Plugin
+googleAuth = "21.2.0"       # Google Sign-In Client
+
+[libraries]
+# --- CORE AND TESTING LIBRARIES ---
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+
+# === LOCATION/ROOM/LIFECYCLE/WORKER LIBRARIES ===
+play-services-maps = { group = "com.google.android.gms", name = "play-services-maps", version.ref = "playServicesMaps" }
+play-services-location = { group = "com.google.android.gms", name = "play-services-location", version.ref = "playServicesLocation" }
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+lifecycle-viewmodel = { group = "androidx.lifecycle", name = "lifecycle-viewmodel", version.ref = "lifecycle" }
+lifecycle-livedata = { group = "androidx.lifecycle", name = "lifecycle-livedata", version.ref = "lifecycle" }
+legacy-support-v4 = { group = "androidx.legacy", name = "legacy-support-v4", version.ref = "legacySupport" }
+# Note: WorkManager is defined as a string in app/build.gradle.kts to avoid build conflicts
+
+# === NEW LIBRARIES FOR AUTHENTICATION ===
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth" } # Version managed by bom
+play-services-auth = { group = "com.google.android.gms", name = "play-services-auth", version.ref = "googleAuth" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
+
+# === NEW PLUGIN FOR FIREBASE/GOOGLE SIGN-IN ===
+google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsServices" }
+

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "669489109065",
+    "project_id": "smart-to-do-tracker",
+    "storage_bucket": "smart-to-do-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669489109065:android:a3a8289b3fade1980c8798",
+        "android_client_info": {
+          "package_name": "com.example.smart_to_do_location_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "669489109065-91nk0i7f0m524k0m4md3f1ekrt458a0c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5JPSzje5ioH5LYqrjEZtm9TuuciGYzIo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "669489109065-91nk0i7f0m524k0m4md3f1ekrt458a0c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

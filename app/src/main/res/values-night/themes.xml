@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+    Base application theme (Night Mode).
+    FIX: The parent is changed to Theme.Material3 to support
+    modern Material Design components like TextInputLayout.
+    -->
+    <style name="Base.Theme.SmartToDoLocationTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+
+    <!--
+    FIX: Specific theme for Login/SignUp activities (Night Mode).
+    This inherits from the base Material theme.
+    You MUST apply this theme in your AndroidManifest.xml
+    -->
+    <style name="Theme.SmartToDoLocationTracker.Login" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- You can customize login-specific attributes here -->
+    </style>
+</resources>
+
